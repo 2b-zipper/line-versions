@@ -1,8 +1,9 @@
 {
   "channels": {
     "stable": {
-      "recommended": 261920183,
+      "recommended": 262000117,
       "versions": [
+        262000117,
         261920183,
         261910181,
         261900178,
